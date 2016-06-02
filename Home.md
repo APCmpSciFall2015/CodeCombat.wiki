@@ -1,1 +1,2 @@
-Welcome to the CodeCombat wiki!
+# Code Combat
+
